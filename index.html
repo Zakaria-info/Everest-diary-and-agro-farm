@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everest Dairy and Agro Farm - Narayanganj, Dhaka, Bangladesh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navbar -->
+    <nav class="navbar fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 h-full flex items-center justify-between">
+            <!-- Logo/Name Section -->
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-500 via-blue-500 to-purple-500 flex items-center justify-center">
+                    <i class="fas fa-leaf text-white text-lg"></i>
+                </div>
+                <h1 class="text-xl md:text-2xl font-bold gradient-text">Everest Dairy & Agro Farm</h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-green-600 transition font-medium">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-green-600 transition font-medium">About Us</a>
+                <a href="#contact" class="text-gray-700 hover:text-green-600 transition font-medium">Contact</a>
+                
+                <!-- Dark Mode Toggle -->
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-sun text-yellow-500"></i>
+                    <div class="toggle-switch" id="darkModeToggle" onclick="toggleDarkMode()">
+                        <div class="toggle-slider"></div>
+                    </div>
+                    <i class="fas fa-moon text-gray-700"></i>
+                </div>
+            </div>
+
+            <!-- Mobile Toggle Button -->
+            <div class="md:hidden flex items-center space-x-4">
+                <!-- Dark Mode Toggle Mobile -->
+                <div class="toggle-switch" id="darkModeToggleMobile" onclick="toggleDarkMode()">
+                    <div class="toggle-slider"></div>
+                </div>
+                
+                <button class="text-gray-700 text-2xl" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu bg-white md:hidden" id="mobileMenu">
+            <div class="container mx-auto px-4 py-4">
+                <ul class="space-y-4">
+                    <li><a href="#home" class="block text-gray-700 hover:text-green-600 transition font-medium">Home</a></li>
+                    <li><a href="#about" class="block text-gray-700 hover:text-green-600 transition font-medium">About Us</a></li>
+                    <li><a href="#contact" class="block text-gray-700 hover:text-green-600 transition font-medium">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section flex items-center justify-center mt-[70px]">
+        <div class="text-center text-white px-4">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4 fade-in-up">Welcome to Everest Dairy & Agro Farm</h2>
+            <p class="text-xl md:text-2xl mb-8 fade-in-up">Fresh Dairy Products & Quality Agricultural Goods</p>
+            <p class="text-lg mb-8 fade-in-up">Located in Narayanganj, Dhaka, Bangladesh</p>
+            <button class="bg-gradient-to-r from-green-500 to-blue-500 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition transform hover:scale-105">
+                Explore Our Products
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Products Section -->
+    <section id="products" class="py-16 px-4">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 gradient-text">Our Premium Dairy Products</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Fresh from our farm to your table - experience the purity of nature</p>
+            
+            <!-- Product Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                
+                <!-- Card 1 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400" alt="Fresh Milk" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Fresh Cow Milk</h3>
+                        <p class="text-gray-600 text-sm mb-4">Pure and organic milk from healthy cows</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳120<span class="text-sm text-gray-500">/L</span></p>
+                                <p class="text-xs text-red-500 line-through">৳150</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=400" alt="Yogurt" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Organic Yogurt</h3>
+                        <p class="text-gray-600 text-sm mb-4">Creamy homemade yogurt</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳80<span class="text-sm text-gray-500">/500g</span></p>
+                                <p class="text-xs text-red-500 line-through">৳100</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=400" alt="Cheese" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Farm Cheese</h3>
+                        <p class="text-gray-600 text-sm mb-4">Artisanal handcrafted cheese</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳350<span class="text-sm text-gray-500">/kg</span></p>
+                                <p class="text-xs text-red-500 line-through">৳400</p>
+                            </div>
+                            <span class="bg-yellow-100 text-yellow-800 text-xs px-3 py-1 rounded-full font-semibold">Limited</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1587049352846-4a222e784099?w=400" alt="Butter" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Pure Butter</h3>
+                        <p class="text-gray-600 text-sm mb-4">Freshly churned farm butter</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳280<span class="text-sm text-gray-500">/kg</span></p>
+                                <p class="text-xs text-red-500 line-through">৳320</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1593958812614-2db6a598c71c?w=400" alt="Ghee" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Desi Ghee</h3>
+                        <p class="text-gray-600 text-sm mb-4">Traditional clarified butter</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳850<span class="text-sm text-gray-500">/kg</span></p>
+                                <p class="text-xs text-red-500 line-through">৳950</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400" alt="Paneer" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Fresh Paneer</h3>
+                        <p class="text-gray-600 text-sm mb-4">Soft cottage cheese</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳300<span class="text-sm text-gray-500">/kg</span></p>
+                                <p class="text-xs text-red-500 line-through">৳350</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400" alt="Cream" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Fresh Cream</h3>
+                        <p class="text-gray-600 text-sm mb-4">Rich dairy cream</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳180<span class="text-sm text-gray-500">/500ml</span></p>
+                                <p class="text-xs text-red-500 line-through">৳220</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1571212515416-fca2ba8651d9?w=400" alt="Buttermilk" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Buttermilk</h3>
+                        <p class="text-gray-600 text-sm mb-4">Refreshing traditional drink</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳50<span class="text-sm text-gray-500">/L</span></p>
+                                <p class="text-xs text-red-500 line-through">৳70</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600788907416-456578634209?w=400" alt="Ice Cream" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Farm Ice Cream</h3>
+                        <p class="text-gray-600 text-sm mb-4">Homemade ice cream varieties</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳250<span class="text-sm text-gray-500">/L</span></p>
+                                <p class="text-xs text-red-500 line-through">৳300</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1628288717044-eb3d1e6c9219?w=400" alt="Kheer" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Sweet Kheer</h3>
+                        <p class="text-gray-600 text-sm mb-4">Traditional milk pudding</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳120<span class="text-sm text-gray-500">/500g</span></p>
+                                <p class="text-xs text-red-500 line-through">৳150</p>
+                            </div>
+                            <span class="bg-yellow-100 text-yellow-800 text-xs px-3 py-1 rounded-full font-semibold">Limited</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1596786555890-f5d0ee52e9ba?w=400" alt="Lassi" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Mango Lassi</h3>
+                        <p class="text-gray-600 text-sm mb-4">Seasonal fruit yogurt drink</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳90<span class="text-sm text-gray-500">/500ml</span></p>
+                                <p class="text-xs text-red-500 line-through">৳110</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="gradient-border product-card">
+                    <div class="gradient-border-content p-4">
+                        <div class="h-48 bg-gray-200 rounded-lg mb-4 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400" alt="Mishti Doi" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Mishti Doi</h3>
+                        <p class="text-gray-600 text-sm mb-4">Traditional sweet yogurt</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <p class="text-2xl font-bold text-green-600">৳100<span class="text-sm text-gray-500">/500g</span></p>
+                                <p class="text-xs text-red-500 line-through">৳130</p>
+                            </div>
+                            <span class="bg-green-100 text-green-800 text-xs px-3 py-1 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment/Other Products Section -->
+    <section class="py-16 px-4 bg-gray-100">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 gradient-text">Farm Fresh Produce</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Organically grown crops and farm-raised poultry</p>
+            
+            <div class="flex flex-col space-y-6">
+                
+                <!-- Rice Card -->
+                <div class="equipment-gradient rounded-xl p-6 flex flex-col md:flex-row items-center gap-6 shadow-lg">
+                    <div class="w-full md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500" alt="Rice" class="w-full h-64 object-cover rounded-lg">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <h3 class="text-2xl font-bold mb-3">Premium Basmati Rice</h3>
+                        <p class="text-gray-700 mb-4">Aromatic long-grain rice cultivated with traditional farming methods. Perfect for biryani and special dishes.</p>
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <span class="text-3xl font-bold text-green-600">৳65/kg</span>
+                            <span class="text-gray-500 line-through">৳75/kg</span>
+                            <span class="bg-green-600 text-white px-4 py-2 rounded-full font-semibold">Available in Bulk</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Potato Card -->
+                <div class="equipment-gradient rounded-xl p-6 flex flex-col md:flex-row-reverse items-center gap-6 shadow-lg">
+                    <div class="w-full md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500" alt="Potato" class="w-full h-64 object-cover rounded-lg">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <h3 class="text-2xl font-bold mb-3">Fresh Potatoes</h3>
+                        <p class="text-gray-700 mb-4">Locally grown high-quality potatoes. Rich in nutrients and perfect for all your cooking needs.</p>
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <span class="text-3xl font-bold text-green-600">৳35/kg</span>
+                            <span class="text-gray-500 line-through">৳42/kg</span>
+                            <span class="bg-green-600 text-white px-4 py-2 rounded-full font-semibold">Fresh Stock Available</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ducks Card -->
+                <div class="equipment-gradient rounded-xl p-6 flex flex-col md:flex-row items-center gap-6 shadow-lg">
+                    <div class="w-full md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1612170153139-6f881ff067e0?w=500" alt="Ducks" class="w-full h-64 object-cover rounded-lg">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <h3 class="text-2xl font-bold mb-3">Farm Ducks & Duck Eggs</h3>
+                        <p class="text-gray-700 mb-4">Healthy free-range ducks and fresh duck eggs. Rich in protein and omega-3 fatty acids.</p>
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <span class="text-3xl font-bold text-green-600">৳450/duck</span>
+                            <span class="text-gray-500 line-through">৳520/duck</span>
+                            <span class="bg-yellow-600 text-white px-4 py-2 rounded-full font-semibold">Limited Quantity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chicken Card -->
+                <div class="equipment-gradient rounded-xl p-6 flex flex-col md:flex-row-reverse items-center gap-6 shadow-lg">
+                    <div class="w-full md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=500" alt="Chicken" class="w-full h-64 object-cover rounded-lg">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <h3 class="text-2xl font-bold mb-3">Organic Chickens & Eggs</h3>
+                        <p class="text-gray-700 mb-4">Farm-raised organic chickens and fresh eggs. Antibiotic-free and naturally fed for superior quality.</p>
+                        <div class="flex flex-wrap gap-4 items-center">
+                            <span class="text-3xl font-bold text-green-600">৳380/chicken</span>
+                            <span class="text-gray-500 line-through">৳450/chicken</span>
+                            <span class="bg-green-600 text-white px-4 py-2 rounded-full font-semibold">In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Updates and Achievements Section -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Updates Section (Left 2/3) -->
+                <div class="lg:col-span-2">
+                    <h2 class="text-3xl font-bold mb-6 gradient-text">Upcoming Updates</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="update-card bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-gradient-to-br from-green-500 to-blue-500 text-white w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-tractor text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-2">New Organic Vegetable Farm</h3>
+                                    <p class="text-gray-600 mb-2">Launching our 5-acre organic vegetable farm next month with seasonal crops including tomatoes, cucumbers, and leafy greens.</p>
+                                    <span class="text-sm text-blue-600 font-semibold">Expected: March 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="update-card bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-gradient-to-br from-purple-500 to-pink-500 text-white w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-truck text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-2">Home Delivery Service</h3>
+                                    <p class="text-gray-600 mb-2">Introducing contactless home delivery across Dhaka division. Order fresh products from your phone!</p>
+                                    <span class="text-sm text-purple-600 font-semibold">Coming Soon: February 2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="update-card bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-gradient-to-br from-orange-500 to-red-500 text-white w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-award text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-2">Organic Certification Process</h3>
+                                    <p class="text-gray-600 mb-2">We're working towards official organic certification from Bangladesh Standards and Testing Institution (BSTI).</p>
+                                    <span class="text-sm text-orange-600 font-semibold">In Progress</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="update-card bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-gradient-to-br from-green-500 to-teal-500 text-white w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-shopping-cart text-2xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-semibold mb-2">Farm Store Opening</h3>
+                                    <p class="text-gray-600 mb-2">Opening a retail store in Narayanganj where customers can purchase directly from the farm at wholesale prices.</p>
+                                    <span class="text-sm text-teal-600 font-semibold">Expected: April 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements Section (Right 1/3) -->
+                <div class="lg:col-span-1">
+                    <h2 class="text-3xl font-bold mb-6 gradient-text">Our Achievements</h2>
+                    
+                    <div class="space-y-4">
+                        <div class="achievement-card bg-white p-6 rounded-xl shadow-md text-center">
+                            <div class="text-4xl mb-3">🏆</div>
+                            <h3 class="text-3xl font-bold gradient-text mb-2">500+</h3>
+                            <p class="text-gray-600 font-medium">Happy Customers</p>
+                        </div>
+
+                        <div class="achievement-card bg-white p-6 rounded-xl shadow-md text-center">
+                            <div class="text-4xl mb-3">🐄</div>
+                            <h3 class="text-3xl font-bold gradient-text mb-2">50+</h3>
+                            <p class="text-gray-600 font-medium">Healthy Dairy Cattle</p>
+                        </div>
+
+                        <div class="achievement-card bg-white p-6 rounded-xl shadow-md text-center">
+                            <div class="text-4xl mb-3">🌾</div>
+                            <h3 class="text-3xl font-bold gradient-text mb-2">10 Acres</h3>
+                            <p class="text-gray-600 font-medium">Farmland Area</p>
+                        </div>
+
+                        <div class="achievement-card bg-white p-6 rounded-xl shadow-md text-center">
+                            <div class="text-4xl mb-3">⭐</div>
+                            <h3 class="text-3xl font-bold gradient-text mb-2">4.8/5</h3>
+                            <p class="text-gray-600 font-medium">Customer Rating</p>
+                        </div>
+
+                        <div class="achievement-card bg-white p-6 rounded-xl shadow-md text-center">
+                            <div class="text-4xl mb-3">📅</div>
+                            <h3 class="text-3xl font-bold gradient-text mb-2">5 Years</h3>
+                            <p class="text-gray-600 font-medium">In Business</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                
+                <!-- Logo and About -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-green-500 via-blue-500 to-purple-500 flex items-center justify-center">
+                            <i class="fas fa-leaf text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold gradient-text">Everest Dairy & Agro Farm</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">Providing fresh dairy products and quality agricultural goods to our community since 2021.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-green-400 transition"><i class="fab fa-facebook text-2xl"></i></a>
+                        <a href="#" class="text-white hover:text-green-400 transition"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="text-white hover:text-green-400 transition"><i class="fab fa-youtube text-2xl"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div id="about">
+                    <h4 class="text-lg font-semibold mb-4 text-green-400">Contact Us</h4>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-phone mt-1"></i>
+                            <span>+880 1XXX-XXXXXX</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-envelope mt-1"></i>
+                            <span>info@everestfarm.com</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt mt-1"></i>
+                            <span>Narayanganj, Dhaka Division<br>Bangladesh</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-green-400">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#home" class="hover:text-green-400 transition">Home</a></li>
+                        <li><a href="#products" class="hover:text-green-400 transition">Products</a></li>
+                        <li><a href="#about" class="hover:text-green-400 transition">About Us</a></li>
+                        <li><a href="#contact" class="hover:text-green-400 transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-green-400 transition">Career</a></li>
+                        <li><a href="#" class="hover:text-green-400 transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Map -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 text-green-400">Location</h4>
+                    <div class="bg-gray-700 rounded-lg overflow-hidden h-48">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d233667.49994605692!2d90.25487597910156!3d23.78106999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0c1c61277e1%3A0x19870849c04c0!2sNarayanganj!5e0!3m2!1sen!2sbd!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-700 pt-6 text-center text-gray-400">
+                <p>&copy; 2026 Everest Dairy and Agro Farm. All rights reserved. | Designed with ❤️ in Bangladesh</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Dark Mode Toggle
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            const toggles = document.querySelectorAll('#darkModeToggle, #darkModeToggleMobile');
+            toggles.forEach(toggle => toggle.classList.toggle('active'));
+            
+            // Save preference
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem('darkMode', isDark);
+        }
+
+        // Load dark mode preference
+        window.addEventListener('DOMContentLoaded', () => {
+            const isDark = localStorage.getItem('darkMode') === 'true';
+            if (isDark) {
+                document.body.classList.add('dark-mode');
+                const toggles = document.querySelectorAll('#darkModeToggle, #darkModeToggleMobile');
+                toggles.forEach(toggle => toggle.classList.add('active'));
+            }
+        });
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            menu.classList.toggle('active');
+            
+            if (menu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 70;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    const menu = document.getElementById('mobileMenu');
+                    if (menu.classList.contains('active')) {
+                        toggleMobileMenu();
+                    }
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.product-card, .update-card, .achievement-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+                observer.observe(card);
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.15)';
+            } else {
+                navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+
+</body>
+</html>
